@@ -1,0 +1,17 @@
+{
+  "name": "sk-banjara-reels",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "include": [
+      "index.html",
+      "admin.html"
+    ],
+    "run_worker_first": [
+      "/admin.html",
+      "/api/*"
+    ]
+  }
+}
