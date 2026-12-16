@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK Banjara Reels Admin</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+.login {
+  background: white;
+  padding: 30px;
+  width: 85%;
+  max-width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px #0002;
+}
+h2 { color: #a90019; text-align: center; }
+input, button {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 7px;
+  border: 1px solid #ccc;
+}
+button {
+  background: #a90019;
+  color: white;
+  border: 0;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="login">
+<h2>SK BANJARA REELS</h2>
+<h3>Admin Login</h3>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button onclick="login()">LOGIN</button>
+<p id="message"></p>
+</div>
+<script>
+function login() {
+ document.getElementById("message").textContent =
+ "Secure login setup is pending. Please configure authentication before publishing.";
+}
+</script>
+</body>
+</html>
