@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SK Banjara Reels | News & Entertainment</title>
+<meta name="description" content="SK Banjara Reels - Telugu News, Banjara Culture, Entertainment and Trending Videos.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:#202124;font-family:Arial,sans-serif}
+header{background:#a90019;color:white;padding:20px 15px}
+.logo{font-size:27px;font-weight:900;letter-spacing:1px}
+.logo span{color:#ffdf37}
+header p{margin:6px 0 0;font-size:13px}
+nav{background:#171717;display:flex;overflow-x:auto;white-space:nowrap;padding:14px 10px;gap:23px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#ffdf37}
+.breaking{background:#ffdf37;padding:12px;display:flex;gap:12px;overflow:hidden;font-size:13px}
+.breaking b{color:#b00019;white-space:nowrap}
+.container{max-width:1100px;margin:auto;padding:15px}
+.search{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;font-size:15px;margin-bottom:20px}
+.section-title{font-size:20px;border-left:5px solid #b00019;padding-left:10px;margin:25px 0 15px}
+.hero{background:white;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px #0001}
+.hero img{width:100%;height:230px;object-fit:cover}
+.hero-content{padding:16px}
+.tag{color:#b00019;font-weight:bold;font-size:12px}
+.hero h1{font-size:23px;margin:10px 0}
+.hero p{color:#666;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 2px 7px #0001}
+.card img{width:100%;height:125px;object-fit:cover}
+.card-content{padding:11px}
+.card h3{font-size:15px;line-height:1.5;margin:8px 0}
+.card p{font-size:12px;color:#666}
+button{background:#b00019;color:white;border:0;padding:10px 15px;border-radius:5px}
+.video-box{background:#202020;color:white;text-align:center;padding:35px 10px;border-radius:9px}
+footer{background:#171717;color:white;text-align:center;padding:28px 15px;margin-top:30px}
+footer a{color:white;margin:7px;text-decoration:none;font-size:13px}
+@media(min-width:700px){
+.container{padding:25px}
+.grid{grid-template-columns:repeat(3,1fr);gap:18px}
+.hero img{height:370px}
+.hero h1{font-size:30px}
+.card img{height:180px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SK <span>BANJARA</span> REELS</div>
+<p>తెలుగు వార్తలు | బంజారా సంస్కృతి | వినోదం</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#banjara">Banjara News</a>
+<a href="#telangana">Telangana</a>
+<a href="#india">India News</a>
+<a href="#movies">Movies</a>
+<a href="#entertainment">Entertainment</a>
+<a href="#videos">Videos</a>
+</nav>
+
+<div class="breaking">
+<b>BREAKING NEWS</b>
+<span>SK Banjara Reels News Websiteకు స్వాగతం!</span>
+</div>
+
+<main class="container">
+
+<input class="search" id="search" placeholder="వార్తలను వెతకండి..." oninput="searchNews()">
+
+<h2 class="section-title">ముఖ్య వార్తలు</h2>
+
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200" alt="Latest News">
+<div class="hero-content">
+<span class="tag">TOP STORY</span>
+<h1>SK Banjara Reels News & Entertainment</h1>
+<p>తెలుగు రాష్ట్రాల వార్తలు, బంజారా సంస్కృతి, సినిమా విశేషాలు మరియు వైరల్ వీడియోలు ఒకే చోట.</p>
+<button onclick="document.getElementById('banjara').scrollIntoView()">Explore News</button>
+</div>
+</section>
+
+<h2 class="section-title" id="banjara">బంజారా వార్తలు</h2>
+<div class="grid">
+<article class="card">
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600" alt="Culture">
+<div class="card-content"><span class="tag">BANJARA CULTURE</span><h3>బంజారా సంస్కృతి మరియు సంప్రదాయాలు</h3><p>మన సంస్కృతి మన గర్వం.</p></div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Festival">
+<div class="card-content"><span class="tag">FESTIVAL</span><h3>బంజారా పండుగలు మరియు ప్రత్యేక విశేషాలు</h3><p>మన సంప్రదాయాల గురించి తెలుసుకోండి.</p></div>
+</article>
+</div>
+
+<h2 class="section-title" id="telangana">తెలంగాణ వార్తలు</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600" alt="News"><div class="card-content"><span class="tag">TELANGANA</span><h3>తెలంగాణ తాజా వార్తలు</h3><p>Latest Updates</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600" alt="City"><div class="card-content"><span class="tag">LOCAL NEWS</span><h3>మన ప్రాంతంలోని ముఖ్యమైన వార్తలు</h3><p>Latest Updates</p></div></article>
+</div>
+
+<h2 class="section-title" id="india">దేశ వార్తలు</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600" alt="World"><div class="card-content"><span class="tag">INDIA NEWS</span><h3>దేశంలోని తాజా పరిణామాలు</h3><p>National Updates</p></div></article>
+</div>
+
+<h2 class="section-title" id="movies">సినిమా వార్తలు</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600" alt="Cinema"><div class="card-content"><span class="tag">MOVIES</span><h3>సినిమా ప్రపంచంలోని తాజా విశేషాలు</h3><p>Movie Updates</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="Entertainment"><div class="card-content"><span class="tag">ENTERTAINMENT</span><h3>ఎంటర్‌టైన్‌మెంట్ అప్‌డేట్స్</h3><p>Entertainment News</p></div></article>
+</div>
+
+<h2 class="section-title" id="entertainment">వినోద ప్రపంచం</h2>
+<div class="grid">
+<article class="card"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600" alt="Music"><div class="card-content"><span class="tag">TRENDING</span><h3>ట్రెండింగ్ వినోద విశేషాలు</h3><p>Trending Updates</p></div></article>
+</div>
+
+<h2 class="section-title" id="videos">వైరల్ వీడియోలు</h2>
+<div class="video-box">
+<h2>Trending Videos</h2>
+<p>మన వీడియోలు త్వరలో ఇక్కడ అందుబాటులో ఉంటాయి.</p>
+</div>
+
+</main>
+
+<footer>
+<h3>SK BANJARA REELS</h3>
+<p>మన వార్తలు - మన సంస్కృతి - మన వినోదం</p>
+<a href="#">Home</a>
+<a href="#banjara">Banjara News</a>
+<a href="#movies">Movies</a>
+<p>Contact: మీ Email ఇక్కడ జోడించండి</p>
+<p>© 2026 SK Banjara Reels. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchNews(){
+let q=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(q)?"block":"none";
+});
+}
+</script>
+
+</body>
+</html>
